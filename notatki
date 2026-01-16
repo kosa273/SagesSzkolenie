@@ -1,0 +1,9 @@
+--inicjacja
+terraform init
+--walidacja
+terraform validate
+--konsola
+terraform console
+--ukladanie kodu (wciecia itp.)
+terraform fmt --recursive
+--
